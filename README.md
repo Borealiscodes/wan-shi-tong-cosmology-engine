@@ -38,9 +38,9 @@ All worldbuilding concepts, cosmological motifs, and artistic inspirations origi
 * ***Intelligence as Structural Compression* (2026) & *Micromegas*:** Establishes that adaptive resilience depends on preserving consequential structural distinctions rather than maximizing raw complexity.
 
 ### 3. Borealiscodes Deterministic Ecosystem Lineage
-* **[`ndh-game-dev-kit`](https://github.com) (`v2.1.0-exp`):** Provides the core zero-float `Q16.16` math toys—symplectic Störmer–Verlet orbits (`04`), cellular sheaf holonomy (`02`), 5-point discrete Laplacian grids (`01`), sensory regulation envelopes (`07`), non-visual Braille/WebAudio bridges (`08`), CLUT8 Bayer dithering (`10`), and Lean 4 overflow proofs (`Q16Saturation.lean`).
-* **[`tome-of-eternal-holonomy`](https://github.com) (`v0.1.0`) & [`Spectral-Labyrinth-Engine`](https://github.com) (`v1.0`):** Supplies the Dual-Ledger (`Ledger 1` / `Ledger 2`) architecture, 4-channel cellular sheaf stalks, Tikhonov singularity clamping ($\lambda_{Q16} = 98$), and `< 4 KB` `SHA-256` replay receipts.
-* **[`MadokaSheafTopology.jl`](https://github.com) & [`Multi-Modal-Portfolios`](https://github.com):** Grounds collapse-surface surgery, thermodynamic conservation, and *Rasa-Darśan* embodied healing.
+* **[`ndh-game-dev-kit`](https://github.com/Borealiscodes/ndh-game-dev-kit) (`v2.1.0-exp`):** Provides the core zero-float `Q16.16` math toys—symplectic Störmer–Verlet orbits (`04`), cellular sheaf holonomy (`02`), 5-point discrete Laplacian grids (`01`), sensory regulation envelopes (`07`), non-visual Braille/WebAudio bridges (`08`), CLUT8 Bayer dithering (`10`), and Lean 4 overflow proofs (`Q16Saturation.lean`).
+* **[`tome-of-eternal-holonomy`](https://github.com/Borealiscodes/tome-of-eternal-holonomy) (`v0.1.0`) & [`Spectral-Labyrinth-Engine`](https://github.com/Borealiscodes/Spectral-Labyrinth-Engine) (`v1.0`):** Supplies the Dual-Ledger (`Ledger 1` / `Ledger 2`) architecture, 4-channel cellular sheaf stalks, Tikhonov singularity clamping ($\lambda_{Q16} = 98$), and `< 4 KB` `SHA-256` replay receipts.
+* **[`MadokaSheafTopology.jl`](https://github.com/Borealiscodes/MadokaSheafTopology.jl) & [`Multi-Modal-Portfolios`](https://github.com/Borealiscodes/Multi-Modal-Portfolios):** Grounds collapse-surface surgery, thermodynamic conservation, and *Rasa-Darśan* embodied healing.
 
 ---
 
