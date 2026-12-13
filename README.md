@@ -13,7 +13,7 @@
 
 Existing *Avatar* fan resources treat the franchise's rich physical–spiritual cosmology—planetary alignments, lunar/solar bending cycles, Harmonic Convergence, Spirit Portals, and the seven-chakra energy conduit—as static prose rather than a coherent dynamical system. Meanwhile, standard floating-point game engines suffer numerical drift across 10,000-year cycles and often introduce unthrottled visual strobes that disrupt sensory regulation.
 
-This companion repository to [`avatar-holonomy-sanctuary`](https://github.com) establishes a **deterministic, zero-dependency HTML5 Canvas observatory** built on three principles:
+This companion repository to [`avatar-holonomy-sanctuary`](https://github.com/Borealiscodes/avatar-holonomy-sanctuary) establishes a **deterministic, zero-dependency HTML5 Canvas observatory** built on three principles:
 
 1. **Coherent Cosmological Translation:** Translating Wan Shi Tong's mechanical planetarium, Harmonic Convergence syzygies, post-Cataclysm aurora wave propagation, and Guru Pathik's seven-pool chakra system into bit-exact fixed-point (`Q16.16`) mathematics.
 2. **Epistemic Sanctity Over Premature Formalization:** Freezing code generation after Episode 2 ensures the mathematical architecture remains grounded in direct, embodied viewing rather than predictive speculation or parametric spoiler leakage.
